@@ -43,7 +43,7 @@ FROM node:8
 
 RUN apt-get update && apt-get install -y postgresql-client
 
-RUN npm install -g lerna yarm flow-bin
+RUN npm install -g lerna yarn flow-bin
 ```
 
 To simplify the command I recommend adding this alias:
