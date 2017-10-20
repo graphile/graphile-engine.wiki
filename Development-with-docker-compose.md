@@ -58,9 +58,9 @@ alias run="docker-compose run --rm"
 When in the graphile-repository, you have access to all command defined in defined in `docker-compose.yml` like this:
 
 ```bash
-run yarn
-run lerna bootstrap
-run npm run watch
+docker-compose run --rm yarn
+docker-compose run --rm lerna bootstrap
+docker-compose run --rm npm run watch
 ```
 
 Watch will keep monitoring and compiling the babel files. Then to run the tests in another terminal:
@@ -68,7 +68,7 @@ Watch will keep monitoring and compiling the babel files. Then to run the tests 
 All commands will be executed from the repository root regardless on the folder you’re in in the repository, if you want to change directory you can enter the container environment by running `run bash` and you then can change directory and run commands as you would without docker.
 
 ```bash
-run lerna run test
+docker-compose run --rm lerna run test
 ```
 
 docker-compose automatically configure and start a postgres server for you to run the tests.
