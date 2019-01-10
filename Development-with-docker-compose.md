@@ -22,7 +22,7 @@ services:
     entrypoint: ["yarn"]
   lerna:
     <<: *js
-    entrypoint: ["lerna"]
+    entrypoint: ["node_modules/.bin/lerna"]
   npm:
     <<: *js
     entrypoint: ["npm"]
@@ -39,11 +39,9 @@ services:
 
 ```dockerfile
 # Dockerfile
-FROM node:8
+FROM node:10
 
 RUN apt-get update && apt-get install -y postgresql-client
-
-RUN npm install -g lerna yarn flow-bin
 ```
 
 To simplify the command I recommend adding this alias:
