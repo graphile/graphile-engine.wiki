@@ -74,7 +74,7 @@ Or just adjust the defaults in the bash script itself.
     ```sql
     CREATE DATABASE graphileengine_test;
     CREATE DATABASE postgraphile_test;
-    CREATE DATABASE lds_test;
+    CREATE DATABASE lds_test; -- not strictly necessary
     ```
 * `/runpg.sh`
     ```bash
