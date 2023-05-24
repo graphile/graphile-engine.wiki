@@ -94,7 +94,7 @@ Or just adjust the defaults in the bash script itself.
     export LDS_TEST_DATABASE_URL="postgres://$PGUSER@localhost:$PGPORT/lds_test"
 
     echo -n "Container id: "
-    docker run --rm -d -p $PGPORT:5432 -e POSTGRES_USER=$PGUSER --name $CONT_NAME postgraphile-test-databases
+    docker run --rm -d -p $PGPORT:5432 -e POSTGRES_USER=$PGUSER -e POSTGRES_HOST_AUTH_METHOD=trust --name $CONT_NAME postgraphile-test-databases
     echo "Use 'docker stop $CONT_NAME' to stop the container"
     ```
 
